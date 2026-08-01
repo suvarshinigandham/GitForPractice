@@ -1,3 +1,4 @@
 print("hello world")
 x=int(input("enter input"))
-print(x)
+for i in range(5):
+	print(x)
